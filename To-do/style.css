@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    text-align: center;
+}
+html,body{
+    height:100%;
+    width:100%;
+}
+h1{
+    
+    margin: 25px;
+    padding: 25px;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+.inp{
+    width: 60%;
+    padding: 20px;
+    border-radius: 40px;
+    box-shadow: 5px 5px 10px black;
+    margin: auto;
+    position: relative;
+    height: 4em;
+}
+input[type="text"]{
+    width: 80%;
+    position: absolute;
+    left: 20px;
+    top: 10px;
+    text-align: start;
+    border: none;
+    outline: none;
+    height: 70%;
+}
+#add{
+    width: 10%;
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    height: 70%;
+}
+button{
+    border-radius: 25px;
+    cursor: pointer;
+    border: transparent;
+}
+.todo-container{
+    width: 50%;
+    /* padding: 20px; */
+    margin: auto;
+    position: relative;
+
+}
+.taski{
+    text-align: start;
+    margin: 10px;
+    overflow: auto;
+    line-height: 1.5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 40px;
+    box-shadow: 5px 5px 10px black;
+    padding: 20px;
+}
+.delete{
+    line-height: 1.5;
+    background-color: rgba(231, 55, 55, 0.951);
+    padding: 5px 10px;
+}
